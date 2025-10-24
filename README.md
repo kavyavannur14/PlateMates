@@ -1,3 +1,6 @@
+<img width="1901" height="982" alt="image" src="https://github.com/user-attachments/assets/fd187730-36f7-4eda-8ac6-e49d9e828145" />
+
+
 # PlateMates – Restaurant Management System
 
 PlateMates is a full-stack MERN (MongoDB, Express, React, Node.js) web application designed to solve operational inefficiencies for restaurants. It provides a seamless, real-time solution for managing reservations and tracking table status.
